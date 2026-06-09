@@ -1,0 +1,6 @@
+COMBINED DATASET SUMMARY
+==================================================
+Total records (Train + Test): 215063
+Total columns:               7
+Train records:               161297
+Test records:                53766

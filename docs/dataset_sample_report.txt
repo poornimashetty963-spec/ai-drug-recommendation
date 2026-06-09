@@ -1,0 +1,11 @@
+SAMPLE DATASET REPORT
+==================================================
+Original total records: 215,063
+Sampled records:        9,252
+Columns:                7
+Column names:           ['uniqueID', 'drugName', 'condition', 'review', 'rating', 'date', 'usefulCount']
+Unique drugs:           1576
+Unique conditions:      916
+Missing values:         0
+Duplicates:             0
+File size (MB):         4.55

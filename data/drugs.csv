@@ -1,0 +1,37 @@
+Drug Name,Uses,Side Effects,Alternatives,Composition,Category,Therapeutic Class,Risk Level
+Crocin,Fever and Pain Relief,Nausea,Calpol,Paracetamol,Analgesic,Antipyretic,Low
+Calpol,Fever and Pain Relief,Allergic Reaction,Crocin,Paracetamol,Analgesic,Antipyretic,Low
+Dolo,Fever and Pain,Stomach Upset,Crocin,Paracetamol,Analgesic,Antipyretic,Low
+Metacin,Fever and Inflammation,Dizziness,Crocin,Ibuprofen,Analgesic,NSAID,Medium
+Cetirizine,Allergy Relief,Drowsiness,Levocetirizine,Cetirizine,Antihistamine,Antiallergic,Low
+Levocetirizine,Allergy Relief,Headache,Cetirizine,Levocetirizine,Antihistamine,Antiallergic,Low
+Fexofenadine,Seasonal Allergies,Dizziness,Cetirizine,Fexofenadine,Antihistamine,Antiallergic,Low
+Amoxicillin,Bacterial Infections,Nausea,Ampicillin,Amoxicillin,Antibiotic,Penicillin,Medium
+Ampicillin,Bacterial Infections,Skin Rash,Amoxicillin,Ampicillin,Antibiotic,Penicillin,Medium
+Azithromycin,Respiratory Infections,Diarrhea,Erythromycin,Azithromycin,Antibiotic,Macrolide,Medium
+Erythromycin,Skin Infections,Stomach Pain,Azithromycin,Erythromycin,Antibiotic,Macrolide,Medium
+Ciprofloxacin,Urinary Tract Infections,Nausea,Levofloxacin,Ciprofloxacin,Antibiotic,Fluoroquinolone,High
+Levofloxacin,Respiratory UTIs,Dizziness,Ciprofloxacin,Levofloxacin,Antibiotic,Fluoroquinolone,High
+Doxycycline,Acne Infections,Sensitivity to Light,Minocycline,Doxycycline,Antibiotic,Tetracycline,Medium
+Metformin,Type 2 Diabetes,Nausea,Glimepiride,Metformin,Antidiabetic,Biguanide,Low
+Glimepiride,Diabetes Control,Weight Gain,Metformin,Glimepiride,Antidiabetic,Sulfonylurea,Medium
+Insulin,Diabetes Management,Hypoglycemia,Metformin,Insulin,Antidiabetic,Hormone,High
+Amlodipine,High Blood Pressure,Swelling,Enalapril,Amlodipine,Antihypertensive,Calcium Blocker,Low
+Enalapril,Hypertension,Cough,Amlodipine,Enalapril,Antihypertensive,ACE Inhibitor,Medium
+Losartan,Blood Pressure Control,Dizziness,Amlodipine,Losartan,Antihypertensive,ARB,Low
+Atorvastatin,High Cholesterol,Muscle Pain,Rosuvastatin,Atorvastatin,Anticholesterol,Statin,Medium
+Rosuvastatin,Cholesterol Control,Headache,Atorvastatin,Rosuvastatin,Anticholesterol,Statin,Medium
+Omeprazole,Acid Reflux,Headache,Pantoprazole,Omeprazole,Antacid,PPI,Low
+Pantoprazole,Stomach Ulcers,Nausea,Omeprazole,Pantoprazole,Antacid,PPI,Low
+Warfarin,Blood Clot Prevention,Bleeding,Heparin,Warfarin,Anticoagulant,Blood Thinner,High
+Heparin,Clot Prevention,Bruising,Warfarin,Heparin,Anticoagulant,Blood Thinner,High
+Aspirin,Pain and Clot Prevention,Bleeding Risk,Clopidogrel,Aspirin,Antiplatelet,NSAID,Medium
+Clopidogrel,Heart Attack Prevention,Bruising,Aspirin,Clopidogrel,Antiplatelet,Antithrombotic,Medium
+Albuterol,Asthma Relief,Tremor,Formoterol,Albuterol,Bronchodilator,Beta Agonist,Low
+Formoterol,COPD,Headache,Albuterol,Formoterol,Bronchodilator,Beta Agonist,Medium
+Prednisolone,Inflammation,Weight Gain,Dexamethasone,Prednisolone,Steroid,Corticosteroid,Medium
+Dexamethasone,Severe Inflammation,Insomnia,Prednisolone,Dexamethasone,Steroid,Corticosteroid,Medium
+Ondansetron,Nausea Prevention,Constipation,Metoclopramide,Ondansetron,Antiemetic,Serotonin Blocker,Low
+Metoclopramide,Digestive Issues,Drowsiness,Ondansetron,Metoclopramide,Antiemetic,Dopamine Blocker,Medium
+Ibuprofen,Pain and Inflammation,Stomach Bleeding,Naproxen,Ibuprofen,Analgesic,NSAID,Medium
+Naproxen,Arthritis Pain,Heartburn,Ibuprofen,Naproxen,Analgesic,NSAID,Medium

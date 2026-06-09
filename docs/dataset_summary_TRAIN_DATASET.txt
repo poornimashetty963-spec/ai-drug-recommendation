@@ -1,0 +1,35 @@
+Dataset Summary - TRAIN DATASET
+==================================================
+File: c:\Users\Poornima\ai-drug-recommendation\data\drugsComTest_raw.csv
+Records: 161297
+Columns: 7
+
+Column Names:
+  - uniqueID
+  - drugName
+  - condition
+  - review
+  - rating
+  - date
+  - usefulCount
+
+Data Types:
+uniqueID       int64
+drugName         str
+condition        str
+review           str
+rating         int64
+date             str
+usefulCount    int64
+
+Missing Values:
+             Missing Count  Missing %
+uniqueID                 0       0.00
+drugName                 0       0.00
+condition              899       0.56
+review                   0       0.00
+rating                   0       0.00
+date                     0       0.00
+usefulCount              0       0.00
+
+Duplicate Records: 0
